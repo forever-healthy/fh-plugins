@@ -1,6 +1,14 @@
 # Forever Healthy Plugins — Change Log
 
 
+### v0.2.1 — 2026-08-19
+
+* `/demo` skill: resync from evipedia-mcp — adds a `list_updates` step (change
+  feed; bare call now bounded to the last 7 days / 100 entries) and renumbers the
+  remaining steps; server version tracked to 0.1.28 (both plugin manifests
+  stamped accordingly)
+
+
 ### v0.2.0 — 2026-07-17
 
 * New plugin **`evipedia-remote`** — connects to the hosted Evipedia MCP server at
