@@ -1,6 +1,14 @@
 # Forever Healthy Plugins — Change Log
 
 
+### v0.2.2 — 2026-11-29
+
+* `/demo` skill: resync from evipedia-mcp — step 9 names the write tool by its
+  current name, `suggest_review` (renamed from `suggest_intervention` in server
+  0.1.29); server version tracked to 0.1.32 (both plugin manifests stamped
+  accordingly)
+
+
 ### v0.2.1 — 2026-08-19
 
 * `/demo` skill: resync from evipedia-mcp — adds a `list_updates` step (change
