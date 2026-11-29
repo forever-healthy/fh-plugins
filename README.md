@@ -7,6 +7,7 @@
 
 An [Anthropic style plugin marketplace](https://docs.claude.com/en/docs/claude-code/plugins) for compatible environments (Claude Desktop, Claude Code, Grok Build, ...) by [Forever Healthy](https://forever-healthy.org).
 
+This project is part of the Forever Healthy [Longevity AI Stack](https://forever-healthy.org/longevity-ai-stack/).
 
 ## Plugins
 
