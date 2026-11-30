@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "evipedia",
-  "version": "0.1.32",
+  "version": "0.1.33",
   "description": "Evipedia MCP Server (local, over stdio via npx) & /demo skill",
   "author": {
     "name": "Forever Healthy",

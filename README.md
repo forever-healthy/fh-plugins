@@ -1,4 +1,4 @@
-![Version 0.2.2](https://img.shields.io/badge/Version-0.2.2-green.svg)
+![Version 0.2.3](https://img.shields.io/badge/Version-0.2.3-green.svg)
 [![Forever Healthy](https://img.shields.io/badge/(c)_2026-Forever_Healthy-573D7D.svg)](https://forever-healthy.org)
 
 ![Forever Healthy](assets/fh-header.png)
@@ -29,3 +29,7 @@ Same MCP tools and `/demo` skill as `evipedia`, but connects to the **hosted Evi
 See [`evipedia-remote/`](./evipedia-remote) for the plugin manifest and its bundled MCP config.
 
 The MCP server is maintained at [forever-healthy/evipedia-mcp](https://github.com/forever-healthy/evipedia-mcp) and published to npm as [`evipedia-mcp`](https://www.npmjs.com/package/evipedia-mcp).
+
+## Feedback
+
+Bug reports and suggestions are welcome via [GitHub issues](https://github.com/forever-healthy/fh-plugins/issues). A fault in the MCP server itself is best reported at [forever-healthy/evipedia-mcp](https://github.com/forever-healthy/evipedia-mcp/issues).

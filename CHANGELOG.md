@@ -1,6 +1,13 @@
 # Forever Healthy Plugins — Change Log
 
 
+### v0.2.3 — 2026-11-30
+
+* Resync from evipedia-mcp 0.1.33: the server's search description no longer
+  promises a search by category; server version tracked to 0.1.33 (both plugin
+  manifests stamped accordingly)
+
+
 ### v0.2.2 — 2026-11-29
 
 * `/demo` skill: resync from evipedia-mcp — step 9 names the write tool by its
