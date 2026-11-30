@@ -1,6 +1,7 @@
 {
   "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
   "name": "forever-healthy",
+  "description": "Forever Healthy's plugins for Claude Code: evidence reviews of health and longevity interventions from evipedia.ai",
   "owner": {
     "name": "Forever Healthy"
   },

@@ -1,4 +1,4 @@
-![Version 0.2.3](https://img.shields.io/badge/Version-0.2.3-green.svg)
+![Version 0.2.4](https://img.shields.io/badge/Version-0.2.4-green.svg)
 [![Forever Healthy](https://img.shields.io/badge/(c)_2026-Forever_Healthy-573D7D.svg)](https://forever-healthy.org)
 
 ![Forever Healthy](assets/fh-header.png)

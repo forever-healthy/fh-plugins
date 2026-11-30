@@ -1,6 +1,14 @@
 # Forever Healthy Plugins — Change Log
 
 
+### v0.2.4 — 2026-11-30
+
+* Resync from evipedia-mcp 0.1.34: the search ranks a review's own name above a
+  keyword match again; server version tracked to 0.1.34 (both plugin manifests
+  stamped accordingly)
+* The marketplace has a description
+
+
 ### v0.2.3 — 2026-11-30
 
 * Resync from evipedia-mcp 0.1.33: the server's search description no longer
